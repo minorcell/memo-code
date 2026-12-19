@@ -41,7 +41,7 @@ export const metadata: Metadata = {
         shortcut: `${basePath}/logo.svg`,
         apple: `${basePath}/logo.svg`,
     },
-    metadataBase: new URL('https://minorcell.github.io/memo-cli'),
+    metadataBase: new URL('https://minorcell.github.io/memo-code'),
 }
 
 export default function RootLayout({

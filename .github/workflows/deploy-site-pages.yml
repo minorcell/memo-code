@@ -4,10 +4,8 @@ on:
     push:
         branches: [main]
         paths:
-            - "site/**"
-            - ".github/workflows/deploy-web-pages.yml"
-            - 'web/**'
-            - '.github/workflows/deploy-web-pages.yml'
+            - 'site/**'
+            - '.github/workflows/deploy-site-pages.yml'
     workflow_dispatch:
 
 permissions:
@@ -51,7 +49,6 @@ jobs:
               env:
                   GITHUB_ACTIONS: 'true'
                   GITHUB_REPOSITORY: ${{ github.repository }}
-                  NEXT_PUBLIC_BASE_PATH: ''
               run: pnpm build
 
             - name: Upload Pages artifact
